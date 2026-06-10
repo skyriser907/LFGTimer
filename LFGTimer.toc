@@ -1,0 +1,8 @@
+## Interface: 120000
+## Title: LFGTimer
+## Notes: Adds a timer to the Premade Groups frame when you start a group.
+## Author: User
+## Version: 1.0.0
+## SavedVariables: LFGTimerDB
+
+LFGTimer.lua
